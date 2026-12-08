@@ -3,7 +3,7 @@
 
 body {
 	font-family: 'Fira Sans', 'Montserrat', Calibri, "Helvetica Neue", Helvetica, Arial, sans-serif;
-	background-color: #f2f2f2; /*0c223e*/
+	background-color: #fff; /*0c223e*/
 	color: #0c223e;
 	line-height: 1.2em;
 	margin-top: 100px;
@@ -12,13 +12,13 @@ body {
 }
 
 h1 {
-	color: #0f3b74;
-	font-weight: normal;
+	color: #520089;
+	font-weight: bold;
 	font-size: 32pt;
 	line-height: 1.0em;
 }
 h2, h3 {
-	color: #f6861f;
+	color: #3a0060;
 	font-weight: normal;
 }
 
