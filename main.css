@@ -62,14 +62,15 @@ li {
 
 #photo {
 	float:left;
-	height: 152px;
+	height: 160px;
 	padding-top: 0px;
 }
 
 #photo img {
-	width: 150px;
+	width: 160px;
 	margin-right: 10px;
-	border: #999 1px solid;
+	border: #eee 1px solid;
+	border-radius: 10px;
 }
 
 #title {
